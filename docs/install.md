@@ -20,7 +20,7 @@ See [Development](development.md) for the full build/test/lint workflow if you'r
 
 ## Prebuilt binaries
 
-Releases are tag-triggered ([GoReleaser](https://goreleaser.com) via CI) and publish prebuilt archives for macOS, Linux, and Windows (amd64/arm64), with a `checksums.txt`, on the [releases page](https://github.com/rangertaha/coinbase-mcp/releases) once the first version is tagged.
+Releases are started by hand on a version tag ([GoReleaser](https://goreleaser.com) via CI) and publish prebuilt archives for macOS, Linux, and Windows (amd64/arm64), with a `checksums.txt`, on the [releases page](https://github.com/rangertaha/coinbase-mcp/releases) once the first version is tagged.
 
 ## Next: configure it
 

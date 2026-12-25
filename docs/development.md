@@ -36,11 +36,11 @@ npx @modelcontextprotocol/inspector ./bin/coinbase mcp
 
 ## Releasing
 
-Releases are tag-triggered: pushing a `vX.Y.Z` tag runs [GoReleaser](https://goreleaser.com) in CI to publish archives and a GitHub Release (see [Install](install.md)).
+Releases are started by hand on a `vX.Y.Z` tag: `gh workflow run release.yml --ref vX.Y.Z` runs [GoReleaser](https://goreleaser.com) in CI to publish archives and a GitHub Release (see [Install](install.md)).
 
 ```sh
 make next        # print the next version svu would compute, from conventional commits
 make bump        # tag that version locally (override with BUMP=major|minor|patch or TAG=vX.Y.Z)
 ```
 
-Then `git push origin` the tag `make bump` created to trigger the release workflow. `make snapshot` builds release artifacts locally with GoReleaser, without publishing anything.
+Then `git push origin` the tag `make bump` created and start the release workflow on it. `make snapshot` builds release artifacts locally with GoReleaser, without publishing anything.
