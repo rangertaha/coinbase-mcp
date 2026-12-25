@@ -1,14 +1,14 @@
 name: Release
 
 on:
-  push:
-    tags: ["v*"]
+  workflow_dispatch:
 
 permissions:
   contents: write
 
 jobs:
   goreleaser:
+    if: github.ref_type == 'tag'
     name: goreleaser
     runs-on: ubuntu-latest
     steps:
